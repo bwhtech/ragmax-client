@@ -1,0 +1,29 @@
+{
+  "name": "@ragmax/client",
+  "version": "0.1.0",
+  "description": "The interface of the RAG Max server, a typed HTTP client for it, and tools for a consumer's model.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "bun": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "rag",
+    "ragmax",
+    "pdf",
+    "citations"
+  ]
+}
